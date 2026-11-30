@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
 import { TypeAnimation } from "react-type-animation";
 import { Download, Mail, FolderGit2, Github, Linkedin, Twitter, ArrowDown, Eye } from "lucide-react";
-import profileImg from "@/assets/profile.png";
 import { ParticleField } from "./ParticleField";
+import { DeveloperID } from "./DeveloperID";
 
 export function Hero() {
   return (
@@ -58,13 +58,13 @@ export function Hero() {
             >
               <TypeAnimation
                 sequence={[
-                  "Full Stack Developer",
+                  "Frontend Developer",
                   2000,
-                  "React Developer",
+                  "MERN Full Stack Developer",
                   2000,
-                  "MERN Stack Developer",
+                  "Exploring Artificial Intelligence",
                   2000,
-                  "Frontend Engineer",
+                  "Learning RAG Systems",
                   2000,
                 ]}
                 wrapper="span"
@@ -123,7 +123,7 @@ export function Hero() {
             >
               {[
                 { Icon: Github, href: "https://github.com/girmajirahul" },
-                { Icon: Linkedin, href: "https://www.linkedin.com/in/rahul-girmaji"},
+                { Icon: Linkedin, href: "https://www.linkedin.com/in/rahul-girmaji" },
                 { Icon: Twitter, href: "https://twitter.com" },
                 { Icon: Mail, href: "mailto:rahulgirmaji2505@gmail.com" },
               ].map(({ Icon, href }, i) => (
@@ -142,7 +142,7 @@ export function Hero() {
           </div>
 
           {/* Profile */}
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.4, duration: 0.8 }}
@@ -168,33 +168,24 @@ export function Hero() {
               />
               <div className="absolute inset-4 rounded-full bg-background overflow-hidden">
                 <img
-                  src={profileImg}
+                  src="/profile.png"
                   alt="Rahul Girmaji"
                   width={400}
                   height={400}
                   className="w-full h-full object-cover"
                 />
               </div>
-              {/* Floating tech badges */}
-              {/* {["React", "Node", "Mongo", "TS"].map((t, i) => {
-                const angle = (i / 4) * Math.PI * 2;
-                return (
-                  <motion.div
-                    key={t}
-                    animate={{ y: [0, -10, 0] }}
-                    transition={{ duration: 3, repeat: Infinity, delay: i * 0.4 }}
-                    className="absolute glass-strong rounded-full px-4 py-2 text-xs font-mono font-semibold"
-                    style={{
-                      top: `${50 + Math.sin(angle) * 55}%`,
-                      left: `${50 + Math.cos(angle) * 55}%`,
-                      transform: "translate(-50%, -50%)",
-                    }}
-                  >
-                    {t}
-                  </motion.div>
-                );
-              })} */}
+             
             </div>
+          </motion.div> */}
+          {/* Realistic Developer Identity Badge */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ delay: 0.4, duration: 0.8 }}
+            className="relative w-full"
+          >
+            <DeveloperID />
           </motion.div>
         </div>
 

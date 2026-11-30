@@ -27,7 +27,7 @@ const stats = [
 
 export function About() {
   return (
-    <section id="about" className="relative py-32 overflow-hidden">
+    <section id="about" className="relative py-3 overflow-hidden">
       <div className="absolute top-1/2 left-0 w-[600px] h-[600px] rounded-full blur-[150px] opacity-20"
         style={{ background: "var(--neon-purple)" }} />
 
